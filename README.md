@@ -45,3 +45,24 @@ Personal Java coding practice project.
 ## Application Screenshot
 
 ![String Reversal GUI](screenshots/app.png)
+
+## Download and Run the Application
+
+You can run this application using the executable JAR file.
+
+### Requirements
+- Java Runtime Environment (JRE) or JDK installed.
+
+### Steps
+1. Download `StringReversalGUI.jar` from the repository.
+2. Open a terminal in the downloaded file's folder.
+3. Run:
+
+```bash
+java -jar StringReversalGUI.jar
+```
+
+The String Reversal GUI application will launch.
+
+### Note
+The application requires Java to be installed on your computer.
