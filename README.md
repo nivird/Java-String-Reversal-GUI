@@ -41,3 +41,7 @@ A desktop application built using Java Swing that reverses user-entered words an
 ## Developer
 
 Personal Java coding practice project.
+
+## Application Screenshot
+
+![String Reversal GUI](screenshots/app.png)
